@@ -1,8 +1,10 @@
 function Header() {
-  return <div className="headerWrapper">
-    <span>👗🤑💅🎒💍</span>
-    <h1>Shopping List</h1>
-    <span>👢🧢💄💼🧳</span>
+  return <div className="app-header">
+    <div className="container app-header__inner">      
+      <span>👗🤑💅🎒💍</span>
+      <h1 className="app-header__title">Shopping List</h1>
+      <span>👢🧢💄💼🧳</span>
+    </div>
   </div>;
 }
 

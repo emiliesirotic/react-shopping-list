@@ -1,56 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
+
+/* VARIABLES */
+
+body{
+  --primary-font: 'Noto Sans', 'Arial', sans-serif;
+  --secondary-font: 'Roboto Slab', 'Arial', sans-serif;
+}
+
+/* GLOBAL STYLES */
+
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Arial', sans-serif;
+  font-family: var(--primary-font);
+  background-color: #FFEBF6;
 }
 
 *{
   box-sizing: border-box;
 }
 
-.appWrapper{
+.container{
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  width: calc(100% - 40px);
+}
+
+.app{
   width: 100%;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
-.headerWrapper {
+h2{
+  background-color: #FCE723;
+  font-size: 1.125rem;
+  padding: 0.125rem 0.25rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  display: inline-block;
+  font-family: var(--secondary-font);
+}
+
+/* HEADER */
+
+.app-header {
   width: 100%;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
   background-color: #F7A1B8;
   color: white;
   padding: 10px;
 }
 
-.mainWrapper{
+.app-header__inner{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* LIST */
+
+.app-list{
+  position: relative;
+}
+
+.app-list__title{
+  position: absolute;
+  left: 40px;
+  top: 0;
+  margin: 0;
+  transform: translateY(-50%);
+}
+
+.app-list__wrapper{
   width: 100%;
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 40px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
-  padding-left: 0;
-  padding-top: 32px;
 }
 
-.sortWrapper{
+.app-list__sort{
   width: 80%;
   margin: 20px auto 0 auto;
   display: flex;
   justify-content: flex-end;
 }
 
-.listWrapper{
-  border: 1px solid grey;
+/* LIST ITEM */
+
+.app-list__item{
+  width: 100%;
+  border-top: 1px solid grey;
+  border-bottom: 1px solid grey;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 80%;
-  padding: 0 10px;
-  border-radius: 10px;
+  padding: 10px 0;
+}
+
+.app-list__item__title{
+  font-weight: 700;
 }
 
 .doneBtn{

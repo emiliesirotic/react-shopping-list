@@ -13,18 +13,24 @@ function Main({items, handleAddItem, handleDeleteItem, handleDoneItem}) {
   }
 
   return (
-    <div>
-      <Form handleAddItem={handleAddItem} />
-      <ul className="mainWrapper">
-        {sortedItems.map((item) => (
-          <List key={item.id} item={item} handleDeleteItem={handleDeleteItem} handleDoneItem={handleDoneItem} />
-        ))}
-      </ul>
-      <div className="sortWrapper">
-        <select className="select" value={sortBy} onChange={(e) => setSortBy(e.target.value)}>
-          <option value="input">Sort by input</option>
-          <option value="packed">Sort by packed</option>
-        </select>
+    <div className="app-form">
+      <div className="app-form__inner container">
+        <h2>Add Item</h2>
+        <Form handleAddItem={handleAddItem} />
+      </div>
+      <div className="app-list container">
+        <h2 className="app-list__title">List</h2>
+        <ul className="app-list__wrapper">
+          {sortedItems.map((item) => (
+            <List key={item.id} item={item} handleDeleteItem={handleDeleteItem} handleDoneItem={handleDoneItem} />
+          ))}
+        </ul>
+        <div className="app-list__sort">
+          <select className="select" value={sortBy} onChange={(e) => setSortBy(e.target.value)}>
+            <option value="input">Sort by input</option>
+            <option value="packed">Sort by packed</option>
+          </select>
+        </div>
       </div>
     </div>
   )

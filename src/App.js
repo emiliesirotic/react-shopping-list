@@ -23,7 +23,7 @@ function App() {
   };
 
   return (
-    <div className="appWrapper">
+    <div className="app">
       <Header />
       <Main
         items={items}
